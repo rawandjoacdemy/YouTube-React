@@ -1,6 +1,5 @@
 import { IoMenu } from "react-icons/io5";
 import style from "./SideBar.module.css";
-import { useState } from "react";
 import { FaYoutube } from "react-icons/fa";
 import { IoMdNotificationsOutline } from "react-icons/io";
 import { MdPerson } from "react-icons/md";

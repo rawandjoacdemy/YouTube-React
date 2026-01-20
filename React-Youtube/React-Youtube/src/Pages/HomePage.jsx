@@ -2,7 +2,6 @@ import { useState, useEffect } from "react";
 import MainHeader from "../components/MainHeader";
 import NavBar from "../components/NavBar";
 import SideBar from "../components/SideBar";
-import VideoCard from "../components/VideoCard";
 import VideoContainer from "../components/VideoContainer";
 import "./HomePage.css";
 import data from "../../data.json";
