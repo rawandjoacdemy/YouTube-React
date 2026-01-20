@@ -1,0 +1,49 @@
+.nav {
+  margin-left: 240px;
+  padding: 20px 0;
+  position: fixed;
+  height: 56px;
+  width: calc(100% - 240px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-x: auto;
+  overflow-y: hidden;
+  white-space: nowrap;
+  z-index: 1000;
+  background-color: #000000ee;
+}
+
+.nav::-webkit-scrollbar {
+  height: 0;
+}
+
+.navlist {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  overflow: hidden;
+  flex-shrink: 0;
+  gap: 12px;
+}
+
+.navlink {
+  background-color: rgba(128, 128, 128, 0.845);
+  text-decoration: none;
+  color: white;
+  border-radius: 10px;
+  padding: 5px 10px;
+  display: inline-block;
+  text-align: center;
+  transition: background-color 0.2s;
+  flex-shrink: 0;
+}
+
+.navlink:hover {
+  background-color: rgba(128, 128, 128, 0.6);
+}
+
+.navlink.active {
+  background-color: #fff;
+  color: #030303;
+}

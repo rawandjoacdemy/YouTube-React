@@ -1,0 +1,70 @@
+.profilepage {
+  margin: 56px 250px 0px 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-content: center;
+  box-sizing: border-box;
+}
+
+/* Sections inside profile */
+div.primary,
+div.channels {
+  border-bottom: 1px solid gray;
+  padding-bottom: 20px;
+}
+
+/* Top heading section */
+.topdiv {
+  margin: 40px 0px 12px;
+  display: inline-block;
+}
+
+/* Profile image container */
+.image {
+  float: right;
+  margin-bottom: 10px;
+}
+
+/* Profile image */
+.pic {
+  border-radius: 50%;
+}
+
+/* Links used in profile page */
+.profilepage a {
+  text-decoration: none;
+  color: #3DA6FF;
+}
+
+/* Lists inside profile */
+.profilepage ul {
+  margin: 30px 10px;
+}
+
+/* General container used inside profile */
+.container {
+  display: flex;
+}
+
+/* Profile picture small */
+.profilepic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin: 10px 20px;
+  object-fit: cover;
+}
+
+
+@media (max-width: 768px) {
+  .profilepage {
+    margin: 30px 20px 0px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .profilepage {
+    margin: 20px 10px;
+  }
+}

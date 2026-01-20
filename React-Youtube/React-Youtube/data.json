@@ -1,0 +1,282 @@
+ [
+    {
+      "id": "1",
+      "title": "Learn React in 5 Minutes",
+      "URL": "https://www.youtube.com/watch?v=Ke90Tje7VS0",
+      "thumbnail": "https://img.youtube.com/vi/dGcsHMXbSOA/maxresdefault.jpg",
+      "channel": "Code Academy"
+    },
+    {
+      "id": "2",
+      "title": "JavaScript Crash Course",
+      "URL": "https://www.youtube.com/watch?v=hdI2bqOjy3c",
+      "thumbnail": "https://img.youtube.com/vi/hdI2bqOjy3c/maxresdefault.jpg",
+      "channel": "Traversy Media"
+    },
+    {
+      "id": "3",
+      "title": "HTML & CSS Full Course",
+      "URL": "https://www.youtube.com/watch?v=mU6anWqZJcc",
+      "thumbnail": "https://img.youtube.com/vi/mU6anWqZJcc/maxresdefault.jpg",
+      "channel": "freeCodeCamp"
+    },
+    {
+      "id": "4",
+      "title": "Flexbox in 20 Minutes",
+      "URL": "https://www.youtube.com/watch?v=JJSoEo8JSnc",
+      "thumbnail": "https://img.youtube.com/vi/JJSoEo8JSnc/maxresdefault.jpg",
+      "channel": "Web Dev Simplified"
+    },
+    {
+      "id": "5",
+      "title": "CSS Grid Tutorial",
+      "URL": "https://www.youtube.com/watch?v=EFafSYg-PkI",
+      "thumbnail": "https://img.youtube.com/vi/EFafSYg-PkI/maxresdefault.jpg",
+      "channel": "DesignCourse"
+    },
+    {
+      "id": "6",
+      "title": "React Router Explained",
+      "URL": "https://www.youtube.com/watch?v=Law7wfdg_ls",
+      "thumbnail": "https://img.youtube.com/vi/Law7wfdg_ls/maxresdefault.jpg",
+      "channel": "Academind"
+    },
+    {
+      "id": "7",
+      "title": "Node.js for Beginners",
+      "URL": "https://www.youtube.com/watch?v=TlB_eWDSMt4",
+      "thumbnail": "https://img.youtube.com/vi/TlB_eWDSMt4/maxresdefault.jpg",
+      "channel": "Programming with Mosh"
+    },
+    {
+      "id": "8",
+      "title": "Async JavaScript Explained",
+      "URL": "https://www.youtube.com/watch?v=PoRJizFvM7s",
+      "thumbnail": "https://img.youtube.com/vi/PoRJizFvM7s/maxresdefault.jpg",
+      "channel": "Fireship"
+    },
+    {
+      "id": "9",
+      "title": "Git & GitHub Tutorial",
+      "URL": "https://www.youtube.com/watch?v=RGOj5yH7evk",
+      "thumbnail": "https://img.youtube.com/vi/RGOj5yH7evk/maxresdefault.jpg",
+      "channel": "freeCodeCamp"
+    },
+    {
+      "id": "10",
+      "title": "Build a Todo App in React",
+      "URL": "https://www.youtube.com/watch?v=pCA4qpQDZD8",
+      "thumbnail": "https://img.youtube.com/vi/pCA4qpQDZD8/maxresdefault.jpg",
+      "channel": "Dev Ed"
+    },
+    {
+      "id": "11",
+      "title": "JavaScript Array Methods",
+      "URL": "https://www.youtube.com/watch?v=R8rmfD9Y5-c",
+      "thumbnail": "https://img.youtube.com/vi/R8rmfD9Y5-c/maxresdefault.jpg",
+      "channel": "Net Ninja"
+    },
+    {
+      "id": "12",
+      "title": "Modern CSS Tips",
+      "URL": "https://www.youtube.com/watch?v=1Rs2ND1ryYc",
+      "thumbnail": "https://img.youtube.com/vi/1Rs2ND1ryYc/maxresdefault.jpg",
+      "channel": "Kevin Powell"
+    },
+    {
+      "id": "13",
+      "title": "TypeScript in 15 Minutes",
+      "URL": "https://www.youtube.com/watch?v=BCg4U1FzODs",
+      "thumbnail": "https://img.youtube.com/vi/BCg4U1FzODs/maxresdefault.jpg",
+      "channel": "Fireship"
+    },
+    {
+      "id": "14",
+      "title": "Build Responsive Layouts",
+      "URL": "https://www.youtube.com/watch?v=srvUrASNj0s",
+      "thumbnail": "https://img.youtube.com/vi/srvUrASNj0s/maxresdefault.jpg",
+      "channel": "DesignCourse"
+    },
+    {
+      "id": "15",
+      "title": "Next.js Basics",
+      "URL": "https://www.youtube.com/watch?v=1WmNXEVia8I",
+      "thumbnail": "https://img.youtube.com/vi/1WmNXEVia8I/maxresdefault.jpg",
+      "channel": "Academind"
+    },
+    {
+      "id": "16",
+      "title": "REST API Explained",
+      "URL": "https://www.youtube.com/watch?v=Q-BpqyOT3a8",
+      "thumbnail": "https://img.youtube.com/vi/Q-BpqyOT3a8/maxresdefault.jpg",
+      "channel": "Web Dev Simplified"
+    },
+    {
+      "id": "17",
+      "title": "MongoDB Crash Course",
+      "URL": "https://www.youtube.com/watch?v=-56x56UppqQ",
+      "thumbnail": "https://img.youtube.com/vi/-56x56UppqQ/maxresdefault.jpg",
+      "channel": "Traversy Media"
+    },
+    {
+      "id": "18",
+      "title": "React useEffect Hook",
+      "URL": "https://www.youtube.com/watch?v=0ZJgIjIuY7U",
+      "thumbnail": "https://img.youtube.com/vi/0ZJgIjIuY7U/maxresdefault.jpg",
+      "channel": "Codevolution"
+    },
+    {
+      "id": "19",
+      "title": "State Management in React",
+      "URL": "https://www.youtube.com/watch?v=35lXWvCuM8o",
+      "thumbnail": "https://img.youtube.com/vi/35lXWvCuM8o/maxresdefault.jpg",
+      "channel": "Academind"
+    },
+    {
+      "id": "20",
+      "title": "Build a Portfolio Website",
+      "URL": "https://www.youtube.com/watch?v=OPaLnMw2i_0",
+      "thumbnail": "https://img.youtube.com/vi/OPaLnMw2i_0/maxresdefault.jpg",
+      "channel": "freeCodeCamp"
+    },
+    {
+      "id": "21",
+      "title": "JavaScript Closures",
+      "URL": "https://www.youtube.com/watch?v=1JsJx1x35c0",
+      "thumbnail": "https://img.youtube.com/vi/1JsJx1x35c0/maxresdefault.jpg",
+      "channel": "Net Ninja"
+    },
+    {
+      "id": "22",
+      "title": "Web Performance Tips",
+      "URL": "https://www.youtube.com/watch?v=Q1jBbbU6n3E",
+      "thumbnail": "https://img.youtube.com/vi/Q1jBbbU6n3E/maxresdefault.jpg",
+      "channel": "Google Chrome Devs"
+    },
+    {
+      "id": "23",
+      "title": "Responsive Navbar",
+      "URL": "https://www.youtube.com/watch?v=HbBMp6yUXO0",
+      "thumbnail": "https://img.youtube.com/vi/HbBMp6yUXO0/maxresdefault.jpg",
+      "channel": "Coding Artist"
+    },
+    {
+      "id": "24",
+      "title": "Dark Mode in CSS",
+      "URL": "https://www.youtube.com/watch?v=9zBsdzdE4sM",
+      "thumbnail": "https://img.youtube.com/vi/9zBsdzdE4sM/maxresdefault.jpg",
+      "channel": "Kevin Powell"
+    },
+    {
+      "id": "25",
+      "title": "JWT Authentication",
+      "URL": "https://www.youtube.com/watch?v=7Q17ubqLfaM",
+      "thumbnail": "https://img.youtube.com/vi/7Q17ubqLfaM/maxresdefault.jpg",
+      "channel": "Web Dev Simplified"
+    },
+    {
+      "id": "26",
+      "title": "Build Chat App",
+      "URL": "https://www.youtube.com/watch?v=ZwFA3YMfkoc",
+      "thumbnail": "https://img.youtube.com/vi/ZwFA3YMfkoc/maxresdefault.jpg",
+      "channel": "JavaScript Mastery"
+    },
+    {
+      "id": "27",
+      "title": "React Forms Tutorial",
+      "URL": "https://www.youtube.com/watch?v=7Vo_VCcWupQ",
+      "thumbnail": "https://img.youtube.com/vi/7Vo_VCcWupQ/maxresdefault.jpg",
+      "channel": "Academind"
+    },
+    {
+      "id": "28",
+      "title": "ES6 Features Explained",
+      "URL": "https://www.youtube.com/watch?v=NCwa_xi0Uuc",
+      "thumbnail": "https://img.youtube.com/vi/NCwa_xi0Uuc/maxresdefault.jpg",
+      "channel": "Traversy Media"
+    },
+    {
+      "id": "29",
+      "title": "CSS Animations",
+      "URL": "https://www.youtube.com/watch?v=YszONjKpgg4",
+      "thumbnail": "https://img.youtube.com/vi/YszONjKpgg4/maxresdefault.jpg",
+      "channel": "Online Tutorials"
+    },
+    {
+      "id": "30",
+      "title": "Build Weather App",
+      "URL": "https://www.youtube.com/watch?v=WZNG8UomjSI",
+      "thumbnail": "https://img.youtube.com/vi/WZNG8UomjSI/maxresdefault.jpg",
+      "channel": "Dev Ed"
+    },
+    {
+      "id": "31",
+      "title": "React Performance Tips",
+      "URL": "https://www.youtube.com/watch?v=6F3ONwrCxMg",
+      "thumbnail": "https://img.youtube.com/vi/6F3ONwrCxMg/maxresdefault.jpg",
+      "channel": "Fireship"
+    },
+    {
+      "id": "32",
+      "title": "Frontend Interview Tips",
+      "URL": "https://www.youtube.com/watch?v=8eQwEo2P3tE",
+      "thumbnail": "https://img.youtube.com/vi/8eQwEo2P3tE/maxresdefault.jpg",
+      "channel": "Clever Programmer"
+    },
+    {
+      "id": "33",
+      "title": "Debugging JavaScript",
+      "URL": "https://www.youtube.com/watch?v=H0XScE08hy8",
+      "thumbnail": "https://img.youtube.com/vi/H0XScE08hy8/maxresdefault.jpg",
+      "channel": "freeCodeCamp"
+    },
+    {
+      "id": "34",
+      "title": "UI Design Basics",
+      "URL": "https://www.youtube.com/watch?v=c9Wg6Cb_YlU",
+      "thumbnail": "https://img.youtube.com/vi/c9Wg6Cb_YlU/maxresdefault.jpg",
+      "channel": "DesignCourse"
+    },
+    {
+      "id": "35",
+      "title": "Build Login Form",
+      "URL": "https://www.youtube.com/watch?v=OWNxUVnY3pg",
+      "thumbnail": "https://img.youtube.com/vi/OWNxUVnY3pg/maxresdefault.jpg",
+      "channel": "CodingLab"
+    },
+    {
+      "id": "36",
+      "title": "SEO for Developers",
+      "URL": "https://www.youtube.com/watch?v=JQ7sGZ3Q9i0",
+      "thumbnail": "https://img.youtube.com/vi/JQ7sGZ3Q9i0/maxresdefault.jpg",
+      "channel": "Ahrefs"
+    },
+    {
+      "id": "37",
+      "title": "Web Accessibility",
+      "URL": "https://www.youtube.com/watch?v=20SHvU2PKsM",
+      "thumbnail": "https://img.youtube.com/vi/20SHvU2PKsM/maxresdefault.jpg",
+      "channel": "Google Devs"
+    },
+    {
+      "id": "38",
+      "title": "Deploy React App",
+      "URL": "https://www.youtube.com/watch?v=Q9n2mLqXFpU",
+      "thumbnail": "https://img.youtube.com/vi/Q9n2mLqXFpU/maxresdefault.jpg",
+      "channel": "Netlify"
+    },
+    {
+      "id": "39",
+      "title": "Build E-commerce UI",
+      "URL": "https://www.youtube.com/watch?v=ZxKM3DCV2kE",
+      "thumbnail": "https://img.youtube.com/vi/ZxKM3DCV2kE/maxresdefault.jpg",
+      "channel": "JavaScript Mastery"
+    },
+    {
+      "id": "40",
+      "title": "Full Stack Roadmap",
+      "URL": "https://www.youtube.com/watch?v=nu_pCVPKzTk",
+      "thumbnail": "https://img.youtube.com/vi/nu_pCVPKzTk/maxresdefault.jpg",
+      "channel": "freeCodeCamp"
+    }
+  ]

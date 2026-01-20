@@ -1,0 +1,60 @@
+.headercontainer {
+  position: fixed;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #000000ee;
+  color: white;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 56px;
+  z-index: 1000;
+}
+
+.left,
+.center,
+.right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.searchspan {
+  display: flex;
+}
+
+.searchinput {
+  padding: 5px 10px;
+  border-radius: 50px 0 0 50px;
+  border: none;
+}
+
+.searchbutton {
+  padding: 5px 10px;
+  background-color: #444;
+  border: none;
+  border-radius: 0 50px 50px 0;
+  cursor: pointer;
+}
+
+.createbutton {
+  margin-right: 10px;
+  padding: 5px 10px;
+  background-color: #ff0000;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.icon {
+    margin-right: 5px;
+}
+
+.logo {
+  color: white;
+  text-decoration: none;
+  z-index: 1000;
+}
